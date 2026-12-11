@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/pan-card-validator.svg)](https://www.npmjs.com/package/pan-card-validator)
 [![npm downloads](https://img.shields.io/npm/dm/pan-card-validator.svg)](https://www.npmjs.com/package/pan-card-validator)
-[![CI](https://github.com/vjymisal0/pan-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/vjymisal0/pan-validator/actions/workflows/ci.yml)
+[![CI](https://github.com/vjymisal0/pan-card-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/vjymisal0/pan-card-validator/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Validate and parse Indian PAN (Permanent Account Number) card numbers - zero dependencies.
