@@ -70,4 +70,4 @@ Validation is structural only. It cannot confirm that a PAN was issued or belong
 
 ## Support
 
-[Sponsor this project on GitHub](https://github.com/sponsors/vjymisal0).
+[Sponsor this project on GitHub](https://github.com/sponsors/vjymisal0) or [buy me a coffee](https://buymeacoffee.com/vjymisal0).

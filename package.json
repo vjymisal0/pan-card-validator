@@ -1,7 +1,10 @@
 {
   "name": "pan-card-validator",
-  "version": "1.0.6",
-  "funding": "https://github.com/sponsors/vjymisal0",
+  "version": "1.0.7",
+  "funding": [
+    "https://github.com/sponsors/vjymisal0",
+    "https://buymeacoffee.com/vjymisal0"
+  ],
   "description": "Validate and parse Indian PAN (Permanent Account Number) card numbers",
   "type": "module",
   "main": "./src/index.js",
