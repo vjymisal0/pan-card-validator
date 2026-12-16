@@ -64,13 +64,13 @@ This library validates the structure and the holder-category code (position 4), 
 
 **It cannot verify the 10th check character.** Unlike GSTIN or Aadhaar, the PAN check-digit algorithm is not publicly documented by the Income Tax Department - only their own systems (or the [official verification API](https://eportal.incometax.gov.in/)) can confirm a PAN is genuinely issued. This library only tells you a PAN is *well-formed*, not that it *exists*.
 
-## License
-
-MIT
-
 ## Limitations
 
 Validation is structural only. It cannot confirm that a PAN was issued or belongs to a person; use an authorized government verification channel for that.
+
+## License
+
+MIT
 
 ## Support
 
