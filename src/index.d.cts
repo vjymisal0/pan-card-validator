@@ -9,7 +9,10 @@ export interface ParsedPan {
 }
 
 export interface IsValidPanOptions {
-  /** If provided, the first letter is checked against the PAN's 5th character. */
+  /**
+   * If provided, the first letter is checked against the PAN's 5th character.
+   * For an individual, put the surname first. A blank name is not checked.
+   */
   holderName?: string;
 }
 

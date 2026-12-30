@@ -54,3 +54,33 @@ test('isValidPan cross-checks holderName against the 5th character', () => {
   assert.equal(isValidPan(VALID_INDIVIDUAL_PAN, { holderName: 'Lakshmi' }), true);
   assert.equal(isValidPan(VALID_INDIVIDUAL_PAN, { holderName: 'Kumar' }), false);
 });
+
+test('isValidPan treats a blank holderName like a missing one', () => {
+  for (const holderName of ['', '  ', '\t\n', null, undefined]) {
+    assert.equal(isValidPan(VALID_INDIVIDUAL_PAN, { holderName }), true);
+  }
+});
+
+test('isValidPan returns false, and does not throw, for a holderName that is not text', () => {
+  for (const holderName of [42, true, {}, ['Lakshmi']]) {
+    assert.equal(isValidPan(VALID_INDIVIDUAL_PAN, { holderName }), false);
+  }
+});
+
+test('isValidPan treats null options as no options', () => {
+  assert.equal(isValidPan(VALID_INDIVIDUAL_PAN, null), true);
+  assert.equal(isValidPan('not-a-pan', null), false);
+});
+
+test('parsePan rejects non-English letters that turn into A-Z in capitals', () => {
+  // Dotless i becomes I, and long s becomes S.
+  for (const pan of ['AAAPA0000\u0131', '\u0131AAPA0000A', 'AAAPA0000\u017f']) {
+    assert.deepEqual(parsePan(pan), { valid: false });
+    assert.equal(isValidPan(pan), false);
+  }
+});
+
+test('isValidPan compares only the start of holderName, so a person needs the surname first', () => {
+  assert.equal(isValidPan(VALID_INDIVIDUAL_PAN, { holderName: 'Lakshmi Asha' }), true);
+  assert.equal(isValidPan(VALID_INDIVIDUAL_PAN, { holderName: 'Asha Lakshmi' }), false);
+});

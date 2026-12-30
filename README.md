@@ -48,6 +48,15 @@ isValidPan('AAAPL1234C', { holderName: 'Lakshmi' }); // true - starts with 'L'
 isValidPan('AAAPL1234C', { holderName: 'Kumar' });   // false - starts with 'K', not 'L'
 ```
 
+Only the first letter of `holderName` is compared. For an individual, pass the surname, or put it first. A full name that starts with the first name can fail:
+
+```js
+isValidPan('AAAPL1234C', { holderName: 'Lakshmi Asha' }); // true - surname first
+isValidPan('AAAPL1234C', { holderName: 'Asha Lakshmi' }); // false - starts with 'A', not 'L'
+```
+
+A missing or blank `holderName` is not checked. A value that is not text, such as a number, never matches.
+
 ## What this validates - and what it can't
 
 A PAN is `AAAAA9999A`:

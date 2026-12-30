@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- Stricter: a PAN with a non-English letter that turns into A-Z in capitals, such as the dotless i (`ı`), is now invalid. Before, `ı` was read as `I`.
+- `isValidPan` now treats a `holderName` of only spaces like an empty one, and does not check it. Before, it returned `false`.
+- `isValidPan` no longer throws a `TypeError` when `holderName` is not text or the options are `null`. A name that is not text returns `false`, and `null` options are ignored.
+- The README now says to put the surname first in `holderName` for an individual.
+
 ## 1.0.9
 
 - README follows the package standard: default badge style, License and Support sections.

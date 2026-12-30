@@ -1,6 +1,6 @@
 {
   "name": "pan-card-validator",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "funding": [
     "https://github.com/sponsors/vjymisal0",
     "https://buymeacoffee.com/vjymisal0"
@@ -40,7 +40,7 @@
     "type": "git",
     "url": "git+https://github.com/vjymisal0/pan-card-validator.git"
   },
-  "homepage": "https://github.com/vjymisal0/pan-card-validator#readme",
+  "homepage": "https://pan-card-validator.vijaymisal.tech",
   "bugs": {
     "url": "https://github.com/vjymisal0/pan-card-validator/issues"
   },
